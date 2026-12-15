@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.14.0",
-    "generatedAt": "2026-12-15T08:58:22.992917079Z",
+    "version": "1.15.0",
+    "generatedAt": "2026-12-15T09:25:34.450463775Z",
     "templateType": "trip_b",
     "propertyId": "2442d728-7921-44d2-9cd2-9352b36acb64",
     "homepageId": "01a1ab6e-aded-7cbd-8d80-0807641298b8"
@@ -22,7 +22,7 @@
     "checkin": "14:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n18시 이후에도 입실 가능합니다",
-    "usageGuide": "[공지사항]\n※ 인원 초과 입실 불가, 당일 인원 추가 불가, 인원 변동 시 체크인 하루 전까지 연락 요망\n\n[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n18시 이후에도 입실 가능합니다\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 선결제\n※ 객실 금액은 기준 인원에 대한 금액으로 기준 인원 초과 시 추가 요금 발생 하며 예약 시 인원을 꼭 확인해주세요.\n※ 최대 인원 초과 입실 불가, 당일 인원 추가 불가, 인원 변동 시 체크인 기준 하루 전까지 사전 연락 부탁 드립니다.\n\n[공용바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 공용바베큐장\n- 바베큐 형태: 숯불\n- 제공 구성: 숯+그릴+집게+가위\n- 이용 요금: 2인기준 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 15분\n- 이용 시간: ~ 23:00\n※ 우천/동계/강풍 시 이용 가능 \n※ 사계절 이용 가능 \n※ 동절기에는 공용 바베큐장 이용 권장 \n※ 바베큐장 애견 동반 불가\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 개별 테라스\n- 바베큐 형태:숯불 \n- 제공 구성:석쇠, 숯\n- 이용 요금: 2인기준 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 15분\n- 이용 시간: ~ 23:00\n※ 우천/동계/강풍 시 이용 가능\n※ 개별테라스 바베큐 가능하나 동절기에는 공동 바베큐장 이용 권장\n※ 풀잎향기, 꽃잎향기: 창문 있음 / 처음향기, 마음향기, 나무향기, 솔잎향기: 비닐 또는 천막 없음\n\n[공용수영장]\n- 이용 객실: 전 객실\n- 운영 계절: 하절기\n- 운영 기간: 26년도 6월 12일~9월 27일\n- 온도: 냉수\n- 이용 요금: 무료\n- 이용 시간: 14:00 ~ 20:00\n- 이용 복장: 자유복장\n- 수영장 크기: 가로 500 x 세로 600 x 높이 100(cm)\n※ 수영장에 애견 입수 불가\n※ 우천 시 이용 불가\n※ 운영시간은 현장 상황에 따라 변경될 수 있음\n\n[애견동반]\n- 이용 객실: 전객실\n- 이용 요금: 1마리 당 10,000원 (1박기준/현장결제)\n- 제한 무게: 7kg 소형견\n- 제한 마릿수: 2마리까지\n- 반려동물 허용 종류: 반려견만 가능\n- 제한 사항: 맹견 종류 입실 불가\n\n[스파]\n- 이용 객실: 마음향기, 나무향기, 풀잎향기, 꽃잎향기\n- 스파 형태: 월풀 스파\n- 수용 인원: 1인\n- 이용 요금: 무료\n- 이용 시간: 제한없음\n- 온도 조절: 가능\n- 입욕제 사용: 가능\n\n[불멍]\n- 이용 객실: 전객실\n- 운영 기간: 사계절\n- 이용 장소: 1층 마당\n- 제공 구성: 장작\n- 이용 요금: 20,000원 (1박기준/현장결제)\n- 이용 시간: ~23:00 \n- 개인 불멍 용품(화롯대, 연료 등) 지참: 불가\n- 외부 장작 반입: 불가\n※ 우천, 강풍 시 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 엘레베이터 미보유\n- 넷플릭스 이용 불가\n- 드무리해변 약 2분, 십리포해수욕장 약 13분\n- 펜션 앞 바다에서 바지락 체험 가능\n- 영흥대교 밑 낚시 가능(무료)\n\n[주차장]\n- 주자창 보유\n- 이용 요금: 무료 \n- 주차 대수: 제한없음\n- 전기차 충전기 이용 불가\n※ 전기차 충전은 차량 5분 거리 낚시터 안에서 가능\n\n[픽업]\n- 픽업 종류: 자체픽업\n- 제공 픽업: 입퇴실\n- 장소: 드무리 해변 정류장\n- 이용 요금:무료 \n- 이용 시간 : 제한 없음\n- 픽업 가능 정원: 4인 \n\n- 픽업 종류: 마트픽업\n- 제공 픽업: 입실만\n- 마트명: 나들가게 해피마트\n- 3만원 이상 구매 시 이용 가능",
+    "usageGuide": "※ 인원 초과 입실 불가, 당일 인원 추가 불가, 인원 변동 시 체크인 하루 전까지 연락 요망\n\n[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n18시 이후에도 입실 가능합니다\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 1인 20,000원\n(1박기준)\n※ 객실 금액은 기준 인원에 대한 금액으로 기준 인원 초과 시 추가 요금 발생 하며 예약 시 인원을 꼭 확인해주세요.\n※ 최대 인원 초과 입실 불가, 당일 인원 추가 불가, 인원 변동 시 체크인 기준 하루 전까지 사전 연락 부탁 드립니다.\n\n[공용바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 공용바베큐장\n- 바베큐 형태: 숯불\n- 제공 구성: 숯+그릴+집게+가위\n- 이용 요금: 2인기준 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 15분\n- 이용 시간: ~ 23:00\n※ 우천/동계/강풍 시 이용 가능 \n※ 사계절 이용 가능 \n※ 동절기에는 공용 바베큐장 이용 권장 \n※ 바베큐장 애견 동반 불가\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 개별 테라스\n- 바베큐 형태:숯불 \n- 제공 구성:석쇠, 숯\n- 이용 요금: 2인기준 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 15분\n- 이용 시간: ~ 23:00\n※ 우천/동계/강풍 시 이용 가능\n※ 개별테라스 바베큐 가능하나 동절기에는 공동 바베큐장 이용 권장\n※ 풀잎향기, 꽃잎향기: 창문 있음 / 처음향기, 마음향기, 나무향기, 솔잎향기: 비닐 또는 천막 없음\n\n[공용수영장]\n- 이용 객실: 전 객실\n- 운영 계절: 하절기\n- 운영 기간: 26년도 6월 12일~9월 27일\n- 온도: 냉수\n- 이용 요금: 무료\n- 이용 시간: 14:00 ~ 20:00\n- 이용 복장: 자유복장\n- 수영장 크기: 가로 500 x 세로 600 x 높이 100(cm)\n※ 수영장에 애견 입수 불가\n※ 우천 시 이용 불가\n※ 운영시간은 현장 상황에 따라 변경될 수 있음\n\n[애견동반]\n- 이용 객실: 전객실\n- 이용 요금: 1마리 당 10,000원 (1박기준/현장결제)\n- 제한 무게: 7kg 소형견\n- 제한 마릿수: 2마리까지\n- 반려동물 허용 종류: 반려견만 가능\n- 제한 사항: 맹견 종류 입실 불가\n\n[스파]\n- 이용 객실: 마음향기, 나무향기, 풀잎향기, 꽃잎향기\n- 스파 형태: 월풀 스파\n- 수용 인원: 1인\n- 이용 요금: 무료\n- 이용 시간: 제한없음\n- 온도 조절: 가능\n- 입욕제 사용: 가능\n\n[불멍]\n- 이용 객실: 전객실\n- 운영 기간: 사계절\n- 이용 장소: 1층 마당\n- 제공 구성: 장작\n- 이용 요금: 20,000원 (1박기준/현장결제)\n- 이용 시간: ~23:00 \n- 개인 불멍 용품(화롯대, 연료 등) 지참: 불가\n- 외부 장작 반입: 불가\n※ 우천, 강풍 시 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 엘레베이터 미보유\n- 넷플릭스 이용 불가\n- 드무리해변 약 2분, 십리포해수욕장 약 13분\n- 펜션 앞 바다에서 바지락 체험 가능\n- 영흥대교 밑 낚시 가능(무료)\n\n[주차장]\n- 주자창 보유\n- 이용 요금: 무료 \n- 주차 대수: 제한없음\n- 전기차 충전기 이용 불가\n※ 전기차 충전은 차량 5분 거리 낚시터 안에서 가능\n\n[픽업]\n- 픽업 종류: 자체픽업\n- 제공 픽업: 입퇴실\n- 장소: 드무리 해변 정류장\n- 이용 요금:무료 \n- 이용 시간 : 제한 없음\n- 픽업 가능 정원: 4인 \n\n- 픽업 종류: 마트픽업\n- 제공 픽업: 입실만\n- 마트명: 나들가게 해피마트\n- 3만원 이상 구매 시 이용 가능",
     "reservationGuide": "※ 인원 초과 입실 불가, 당일 인원 추가 불가, 인원 변동 시 체크인 하루 전까지 연락 요망",
     "province": "도/시",
     "city": "시/군/구",
@@ -69,174 +69,11 @@
     },
     "facilities": [
       {
-        "id": "ea466df7-2d7b-411e-aa80-0b1c15386862",
-        "name": "애견동반",
-        "description": "사랑스런 반려견과 함께\n행복한 여행과 추억을 만들어 보세요.\n\n※ 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
-        "usageGuide": "- 이용 객실: 전객실\n- 이용 요금: 1마리 당 10,000원 (1박기준/현장결제)\n- 제한 무게: 7kg 소형견\n- 제한 마릿수: 2마리까지\n- 반려동물 허용 종류: 반려견만 가능\n- 제한 사항: 맹견 종류 입실 불가",
-        "displayOrder": 1,
-        "images": [
-          {
-            "id": "01a1a489-1016-7180-a031-8026d969fbf2",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ea466df7-2d7b-411e-aa80-0b1c15386862/main/1793761807541-d5b75f5v97.webp",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-0f0a-7308-80e8-4c4b2ee19fbe",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ea466df7-2d7b-411e-aa80-0b1c15386862/main/1793761807396-z866l59vki.webp",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-117a-7ce8-8580-9725f6354773",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ea466df7-2d7b-411e-aa80-0b1c15386862/main/1793761808233-8eseimw3uc.webp",
-            "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-116f-7dc8-a481-a3f27acd27f7",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ea466df7-2d7b-411e-aa80-0b1c15386862/main/1793761808325-g2xocfb6aa.webp",
-            "sortOrder": 3,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
-        "id": "cf534698-7184-4ff0-acb3-5d2e42133a28",
-        "name": "스파",
-        "description": "기분좋은 물살을 맞으며 쌓였던 피로를 풀어보세요.\n\n※ 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
-        "usageGuide": "- 이용 객실: 마음향기, 나무향기, 풀잎향기, 꽃잎향기\n- 스파 형태: 월풀 스파\n- 수용 인원: 1인\n- 이용 요금: 무료\n- 이용 시간: 제한없음\n- 온도 조절: 가능\n- 입욕제 사용: 가능",
-        "displayOrder": 2,
-        "images": [
-          {
-            "id": "01a1a489-0fc6-791d-a486-c9f8c3d54a38",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/cf534698-7184-4ff0-acb3-5d2e42133a28/main/1793761807628-ia2qmd9a4p.webp",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-0fd9-7163-98bb-094205eb8126",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/cf534698-7184-4ff0-acb3-5d2e42133a28/main/1793761807630-r99s993h51.webp",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-0f6d-7c97-9494-74095a7b635b",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/cf534698-7184-4ff0-acb3-5d2e42133a28/main/1793761807531-4rbqpdl7jh.webp",
-            "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-0f6d-7663-9310-abacae4ac290",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/cf534698-7184-4ff0-acb3-5d2e42133a28/main/1793761807590-ryf9r4ck7k.webp",
-            "sortOrder": 3,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
-        "id": "01a1a489-09b9-7df8-b1bf-257ad223453b",
-        "name": "바베큐",
-        "description": "객실 테라스 마다 배치되어있는 개별 바베큐와,\n단체 사용이 가능한 공동 바베큐장이 준비되어 있습니다.\n공용바베큐장에서 사계절 바베큐 이용 가능\n\n※ 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
-        "usageGuide": "",
-        "displayOrder": 6,
-        "images": [
-          {
-            "id": "01a1a489-1377-7022-a52e-58f2a27fca25",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761808451-avg2pm68s7.webp",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-125b-70aa-bfe0-b510fb0d1bde",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761808429-8mveb7w9la.webp",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-1270-7ba6-abd0-9836dcf671d3",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761808465-3es09h5p0b.webp",
-            "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-1376-70e0-b0f2-9225a7eada74",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761808533-u6h1fxdnv0.webp",
-            "sortOrder": 3,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-14e0-78ac-9c77-49bcc57e5ccc",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761808880-muh2orvcn8.webp",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-14be-7520-8cb0-c5e3188804c2",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761808968-lmljs11rd5.webp",
-            "sortOrder": 5,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-156e-7eb1-88c4-af939050f1cd",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761809078-xkf6zd9ut9.webp",
-            "sortOrder": 6,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-15a8-7480-bfc1-e76f5120aa83",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761809164-dxpc3gqqxx.webp",
-            "sortOrder": 7,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a1a489-16b2-76c8-88fe-aeaceaad5f43",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09b9-7df8-b1bf-257ad223453b/main/1793761809402-geyk9i9w3v.webp",
-            "sortOrder": 8,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
         "id": "01a1a489-09ba-7003-93a9-7570b1452972",
         "name": "오션뷰",
         "description": "드넓게 펼쳐진 영흥도 바닷가 전경의\n아름다움을 객실안에서 느껴보세요.",
         "usageGuide": "",
-        "displayOrder": 7,
+        "displayOrder": 0,
         "images": [
           {
             "id": "01a1a489-15f9-7fa5-afe6-7c84d0d9b59c",
@@ -281,64 +118,238 @@
         ]
       },
       {
-        "id": "01a1a489-09ba-70a0-9d6e-e8f96a458001",
-        "name": "수영장",
-        "description": "로마스파를 찾아주신 모든 분이\n자유롭게 이용하실수 있는 공용 수영장 입니다.\n\n※ 자세한 내용은 이용안내 페이지 참고 부탁드립니다.",
-        "usageGuide": "",
-        "displayOrder": 8,
+        "id": "cf534698-7184-4ff0-acb3-5d2e42133a28",
+        "name": "스파",
+        "description": "",
+        "usageGuide": "- 이용 객실: 마음향기, 나무향기, 풀잎향기, 꽃잎향기\n- 스파 형태: 월풀 스파\n- 수용 인원: 1인\n- 이용 요금: 무료\n- 이용 시간: 제한없음\n- 온도 조절: 가능\n- 입욕제 사용: 가능",
+        "displayOrder": 1,
         "images": [
           {
-            "id": "01a1a489-188e-70a8-b45b-ba553dba06d3",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09ba-70a0-9d6e-e8f96a458001/main/1793761810022-emv9e0jww3.webp",
+            "id": "01a27904-8908-7c90-9eab-1771904d547c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/cf534698-7184-4ff0-acb3-5d2e42133a28/main/1797326669597-11r1m7uwua.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a1a489-1941-7a09-b35a-729fff051887",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09ba-70a0-9d6e-e8f96a458001/main/1793761810242-s0uebe7pbh.webp",
+            "id": "01a27904-893a-7b1e-b7de-be72546e39eb",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/cf534698-7184-4ff0-acb3-5d2e42133a28/main/1797326669601-1bv9jsvkke.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "ea466df7-2d7b-411e-aa80-0b1c15386862",
+        "name": "애견동반",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전객실\n- 이용 요금: 1마리 당 10,000원 (1박기준/현장결제)\n- 제한 무게: 7kg 소형견\n- 제한 마릿수: 2마리까지\n- 반려동물 허용 종류: 반려견만 가능\n- 제한 사항: 맹견 종류 입실 불가",
+        "displayOrder": 2,
+        "images": [
+          {
+            "id": "01a278f3-1abc-783d-9ea1-840eddddbd1c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ea466df7-2d7b-411e-aa80-0b1c15386862/main/1797325527338-sdrqlth0b7.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a278f3-1b0b-7a5e-82d4-3550e61956d6",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/ea466df7-2d7b-411e-aa80-0b1c15386862/main/1797325527338-644wkleuwo.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "eba1d535-e7ec-429e-9a2a-00c15d1a0e68",
+        "name": "개별바베큐",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전 객실\n- 이용 장소: 개별 테라스\n- 바베큐 형태:숯불 \n- 제공 구성:석쇠, 숯\n- 이용 요금: 2인기준 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 15분\n- 이용 시간: ~ 23:00\n※ 우천/동계/강풍 시 이용 가능\n※ 개별테라스 바베큐 가능하나 동절기에는 공동 바베큐장 이용 권장\n※ 풀잎향기, 꽃잎향기: 창문 있음 / 처음향기, 마음향기, 나무향기, 솔잎향기: 비닐 또는 천막 없음",
+        "displayOrder": 3,
+        "images": [
+          {
+            "id": "01a27902-3a42-7baa-820f-386e5f9f0a80",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/eba1d535-e7ec-429e-9a2a-00c15d1a0e68/main/1797326518302-wnrgx249ar.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27902-3b35-75ec-adbd-b302f5e18888",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/eba1d535-e7ec-429e-9a2a-00c15d1a0e68/main/1797326518302-eds6kiy1iz.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a1a489-1978-769b-9008-ab61eec8c3f4",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09ba-70a0-9d6e-e8f96a458001/main/1793761810347-mnu4qhxmyn.webp",
+            "id": "01a27902-394b-7f38-bc71-e9899b2df226",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/eba1d535-e7ec-429e-9a2a-00c15d1a0e68/main/1797326518306-buit3dfkcc.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "7a551a5f-7d53-4652-abe8-d1366dd6ad0b",
+        "name": "공용바베큐",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전 객실\n- 이용 장소: 공용바베큐장\n- 바베큐 형태: 숯불\n- 제공 구성: 숯+그릴+집게+가위\n- 이용 요금: 2인기준 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 15분\n- 이용 시간: ~ 23:00\n※ 우천/동계/강풍 시 이용 가능 \n※ 사계절 이용 가능 \n※ 동절기에는 공용 바베큐장 이용 권장 \n※ 바베큐장 애견 동반 불가",
+        "displayOrder": 4,
+        "images": [
+          {
+            "id": "01a27902-378c-7607-a154-7ed6129c8411",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a551a5f-7d53-4652-abe8-d1366dd6ad0b/main/1797326517643-j22csajxc3.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27902-3771-7d04-b720-2cd831d89a13",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a551a5f-7d53-4652-abe8-d1366dd6ad0b/main/1797326517645-p1aly0x1f6.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27902-3770-7d71-a148-278d9233fa0b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a551a5f-7d53-4652-abe8-d1366dd6ad0b/main/1797326517649-tylokm5hv9.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a1a489-1a91-738d-8bab-6945151494bf",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09ba-70a0-9d6e-e8f96a458001/main/1793761810351-32ix7nby25.webp",
+            "id": "01a27902-3724-76c9-b51d-ea692241e60e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a551a5f-7d53-4652-abe8-d1366dd6ad0b/main/1797326517644-8654i3zxo5.jpg",
             "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
-          },
+          }
+        ]
+      },
+      {
+        "id": "d3ff9e7e-12bc-4050-a927-815c2459ec95",
+        "name": "공용수영장",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전 객실\n- 운영 계절: 하절기\n- 운영 기간: 26년도 6월 12일~9월 27일\n- 온도: 냉수\n- 이용 요금: 무료\n- 이용 시간: 14:00 ~ 20:00\n- 이용 복장: 자유복장\n- 수영장 크기: 가로 500 x 세로 600 x 높이 100(cm)\n※ 수영장에 애견 입수 불가\n※ 우천 시 이용 불가\n※ 운영시간은 현장 상황에 따라 변경될 수 있음",
+        "displayOrder": 5,
+        "images": [
           {
-            "id": "01a1a489-1a83-77b7-872e-58f111099ae5",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09ba-70a0-9d6e-e8f96a458001/main/1793761810529-inwn9s3fb6.webp",
-            "sortOrder": 4,
+            "id": "01a27902-3d36-7c02-b129-e35138929590",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/d3ff9e7e-12bc-4050-a927-815c2459ec95/main/1797326519199-ho6a9i6hoq.webp",
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a1a489-1a3a-7cf1-9847-a181068e3213",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09ba-70a0-9d6e-e8f96a458001/main/1793761810627-eh7fpxf7m3.webp",
-            "sortOrder": 5,
+            "id": "01a27902-3ce8-7b78-91f9-25a5da5f3308",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/d3ff9e7e-12bc-4050-a927-815c2459ec95/main/1797326519196-1bpnfwhdlh.webp",
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a1a489-1a15-7c09-8bb9-31faefaebf1a",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a1a489-09ba-70a0-9d6e-e8f96a458001/main/1793761810670-81c1lgf8t0.webp",
-            "sortOrder": 6,
+            "id": "01a27902-3ddc-7dbe-8a2d-2b89fefff4ae",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/d3ff9e7e-12bc-4050-a927-815c2459ec95/main/1797326519203-ow2ed5cn2d.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27902-3e79-77a9-9267-9f08aad9f967",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/d3ff9e7e-12bc-4050-a927-815c2459ec95/main/1797326519201-vbnixtww8z.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "43b40431-262c-4c56-82c4-559ce037a771",
+        "name": "불멍",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전객실\n- 운영 기간: 사계절\n- 이용 장소: 1층 마당\n- 제공 구성: 장작\n- 이용 요금: 20,000원 (1박기준/현장결제)\n- 이용 시간: ~23:00 \n- 개인 불멍 용품(화롯대, 연료 등) 지참: 불가\n- 외부 장작 반입: 불가\n※ 우천, 강풍 시 이용 불가",
+        "displayOrder": 6,
+        "images": [
+          {
+            "id": "01a27902-33ec-72bb-a8ce-11a19b5ca179",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/43b40431-262c-4c56-82c4-559ce037a771/main/1797326516210-o51ja62tue.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27902-34c9-7b92-981f-d2015c3840a0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/43b40431-262c-4c56-82c4-559ce037a771/main/1797326516212-4dw788g45q.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27902-34d4-7ee2-8b9a-5b81da68ce19",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/43b40431-262c-4c56-82c4-559ce037a771/main/1797326516218-5mrqril9mt.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "089851a2-9ba1-4e59-bf84-29d9e69f4eb7",
+        "name": "편의 및 주변 시설",
+        "description": "",
+        "usageGuide": "- 와이파이 보유\n- 엘레베이터 미보유\n- 넷플릭스 이용 불가\n- 드무리해변 약 2분, 십리포해수욕장 약 13분\n- 펜션 앞 바다에서 바지락 체험 가능\n- 영흥대교 밑 낚시 가능(무료)",
+        "displayOrder": 7,
+        "images": [
+          {
+            "id": "01a27904-8af7-7ca0-89b8-85a5dd630ea3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/089851a2-9ba1-4e59-bf84-29d9e69f4eb7/main/1797326670248-tvy954iw93.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27904-8af8-7003-b86d-d821ec91e48b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/089851a2-9ba1-4e59-bf84-29d9e69f4eb7/main/1797326670240-vzb4xdzc42.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27904-8b51-7d97-94ba-89528b2167d3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/089851a2-9ba1-4e59-bf84-29d9e69f4eb7/main/1797326670240-i1kr8qe59g.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27904-8ad3-7141-a795-c2357d21b8c5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/089851a2-9ba1-4e59-bf84-29d9e69f4eb7/main/1797326670240-mqeww3tdke.jpg",
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -405,7 +416,7 @@
           {
             "id": "01a273c5-9a0f-7a80-9e2d-3f5617e57c43",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/fGJ7YO5zIp6b.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -415,7 +426,7 @@
           {
             "id": "01a273c5-9a0f-7aaf-a728-92f7e8705a66",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/9C5uE7bcWKks.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -423,7 +434,7 @@
           {
             "id": "01a273c5-9a0f-7b0b-9640-eae715179d6c",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/87V0Sg2NZLT9.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -431,7 +442,7 @@
           {
             "id": "01a273c5-9a0f-7b70-be3d-fa5f17b230e2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/2wdvbycZlWHJ.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -439,7 +450,7 @@
           {
             "id": "01a273c5-9a0f-7be2-beb6-a518deb72fcd",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/Nea43HCDTnbA.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -447,7 +458,7 @@
           {
             "id": "01a273c5-9a0f-7bfe-a4d6-d2480fb9bbeb",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/gX9odRLe3sI7.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -455,7 +466,7 @@
           {
             "id": "01a273c5-9a0f-7c37-a3bd-1f658f6046b2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/eSqhY8bfMtBz.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -463,7 +474,7 @@
           {
             "id": "01a273c5-9a0f-7c86-ab61-8699499b2068",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/y6NRgpQBVZuz.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -471,7 +482,7 @@
           {
             "id": "01a273c5-9a0f-7cc1-8769-907cd02914c5",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/ZgaYlGPy9Wme.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -479,7 +490,7 @@
           {
             "id": "01a273c5-9a0f-7d4d-89e8-ec41974a3484",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/EFQvpT5YsJP4.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -487,7 +498,7 @@
           {
             "id": "01a273c5-9a0f-7d8c-8c3b-046b8b0f2dcb",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/fzVkIjS6T8cx.jpg",
-            "sortOrder": 11,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -495,7 +506,7 @@
           {
             "id": "01a273c5-9a0f-7dc4-a972-c48d0f7b7a1d",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/7OhPpezl9JSg.jpg",
-            "sortOrder": 12,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -503,7 +514,7 @@
           {
             "id": "01a273c5-9a0f-7e41-a814-9dccecca504a",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/7mKadV1gf68M.jpg",
-            "sortOrder": 13,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -511,7 +522,7 @@
           {
             "id": "01a273c5-9a0f-7e5d-ad87-2f6f24eaf2f8",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/1qgwaWdAL0Oe.jpg",
-            "sortOrder": 14,
+            "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -519,7 +530,7 @@
           {
             "id": "01a273c5-9a0f-7f56-b3d2-53c990f3a0fe",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/Xv6rBtfRigeM.jpg",
-            "sortOrder": 15,
+            "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -2071,17 +2082,9 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a1ab6e-e9b4-7580-9615-67db1ffa54e6",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/reservation_hero/1793877523235-563a17hpm1.webp",
+                    "id": "01a27905-7b6c-751d-b736-e249bac39984",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/reservation_hero/1797326731863-zcib9nf59e.jpg",
                     "sortOrder": 0,
-                    "description": "",
-                    "isSelected": true,
-                    "blockId": null
-                  },
-                  {
-                    "id": "01a1ab6e-e9be-742c-be3a-8999225e4dd7",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/reservation_hero/1793877523301-hgstzxc0wx.webp",
-                    "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
