@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-12-15T08:01:01.245301088Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-12-15T08:03:24.982011746Z",
     "templateType": "trip_b",
     "propertyId": "2442d728-7921-44d2-9cd2-9352b36acb64",
     "homepageId": "01a1ab6e-aded-7cbd-8d80-0807641298b8"
@@ -1873,9 +1873,41 @@
                   "title": "Welcome, pension",
                   "images": [
                     {
-                      "id": "01a1ab6e-e99d-79df-ac59-fd620fd84a0b",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1793877522905-tx1ox2xyb3.webp",
+                      "id": "01a278ba-459f-7426-8ff4-3a3a1ef4f806",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802730-9am2j7xxma.jpg",
                       "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "533be838-4a24-48ce-b213-2d44c4e5beff"
+                    },
+                    {
+                      "id": "01a278ba-451d-7613-81a9-ded57d3de980",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802724-e1tyobyn48.jpg",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "533be838-4a24-48ce-b213-2d44c4e5beff"
+                    },
+                    {
+                      "id": "01a278ba-4619-778f-9b65-c06a6833c16f",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802733-0vx772tc97.jpg",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "533be838-4a24-48ce-b213-2d44c4e5beff"
+                    },
+                    {
+                      "id": "01a278ba-45aa-7a1d-92b5-4bc4d6317062",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802735-12n6yhc9pp.jpg",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "533be838-4a24-48ce-b213-2d44c4e5beff"
+                    },
+                    {
+                      "id": "01a278ba-45b0-7016-814d-f5984b246a81",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802733-rfxfp2a5sn.jpg",
+                      "sortOrder": 4,
                       "description": "",
                       "isSelected": true,
                       "blockId": "533be838-4a24-48ce-b213-2d44c4e5beff"
@@ -1888,9 +1920,41 @@
                   "title": "Landscape, Roma Spa pension",
                   "images": [
                     {
-                      "id": "01a1ab6e-e9ac-7c2d-af4c-ec8ae90a3618",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1793877523110-5vhneqckgf.webp",
-                      "sortOrder": 1,
+                      "id": "01a278ba-45ae-7444-ba2a-46dcc03850e5",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802740-c0hx9ua7ox.jpg",
+                      "sortOrder": 5,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "617a82a2-8b80-4f1f-87ee-25446b29fcdf"
+                    },
+                    {
+                      "id": "01a278ba-45b2-791f-b327-83e055d0c7d1",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802737-m3uwt7sfd1.jpg",
+                      "sortOrder": 6,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "617a82a2-8b80-4f1f-87ee-25446b29fcdf"
+                    },
+                    {
+                      "id": "01a278ba-4555-7ab8-b226-cfaa3f20badb",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802734-koge5jkqml.jpg",
+                      "sortOrder": 7,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "617a82a2-8b80-4f1f-87ee-25446b29fcdf"
+                    },
+                    {
+                      "id": "01a278ba-45b7-7ec7-b9a8-8ac9de2a13cc",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802724-hu3pijwh0q.jpg",
+                      "sortOrder": 8,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "617a82a2-8b80-4f1f-87ee-25446b29fcdf"
+                    },
+                    {
+                      "id": "01a278ba-452d-71af-a6e5-875c2ca447e2",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ab6e-aded-7cbd-8d80-0807641298b8/main_about/1797321802734-bp7ne7i917.jpg",
+                      "sortOrder": 9,
                       "description": "",
                       "isSelected": true,
                       "blockId": "617a82a2-8b80-4f1f-87ee-25446b29fcdf"
